@@ -64,6 +64,68 @@
       ]
     },
     {
+      "nome": "als-agenda-da-semana",
+      "versao": "1.1.0",
+      "titulo": "Agenda da semana",
+      "o_que_faz": "Manda todo dia, às 8h, a agenda do dia ou dos próximos 7 dias, por WhatsApp ou e-mail, separada por dia (às 21h da véspera, se amanhã cedo houver compromisso), apontando conflitos e intervalos apertados.",
+      "categoria": "Rotina do dia",
+      "quando": "Todo dia às 08:00 (às 21h da véspera, se amanhã cedo houver compromisso)",
+      "faz": [
+        "Junta a agenda do sistema, os lembretes e os compromissos escritos à mão, sem repetir",
+        "Aponta compromissos no mesmo horário e intervalos de menos de 30 minutos",
+        "Entrega por WhatsApp ou por e-mail, nos próximos 7 dias ou só no dia"
+      ],
+      "custo": "Sem IA, sem custo.",
+      "pede": [
+        {
+          "rotulo": "E-mail da pessoa dona da agenda",
+          "tipo": "texto",
+          "obrigatorio": true
+        },
+        {
+          "rotulo": "Por onde a agenda chega",
+          "tipo": "escolha",
+          "obrigatorio": false,
+          "padrao": "canal"
+        },
+        {
+          "rotulo": "O que a agenda mostra",
+          "tipo": "escolha",
+          "obrigatorio": false,
+          "padrao": "semana"
+        },
+        {
+          "rotulo": "E-mail que recebe a agenda",
+          "tipo": "texto",
+          "obrigatorio": false
+        },
+        {
+          "rotulo": "WhatsApp que recebe a agenda",
+          "tipo": "texto",
+          "obrigatorio": false
+        },
+        {
+          "rotulo": "Compromisso cedo até as",
+          "tipo": "hora",
+          "obrigatorio": false,
+          "padrao": "08:00"
+        },
+        {
+          "rotulo": "Compromissos escritos à mão",
+          "tipo": "texto",
+          "obrigatorio": false
+        }
+      ],
+      "versao_minima": "1.9.0",
+      "horario": "0 8,21 * * *",
+      "arquivo": "pacotes/als-agenda-da-semana-1.1.0.zip",
+      "sha256": "4786f38c7dcedc8d6cd7124eb6296bba03516912a728327c266d5dbd3a255750",
+      "assinatura": "weleH+i/QdXiYY3qP25It/J+Nu8fnyT7bCBWNkGz08nxSv706vkPFhzTqx9UqFO3qmCy3x3Wn0vSVORQveSfBw==",
+      "versoes": [
+        "1.1.0"
+      ]
+    },
+    {
       "nome": "importacao-de-catalogo",
       "versao": "1.0.1",
       "titulo": "Importação de catálogo",
@@ -104,5 +166,5 @@
       ]
     }
   ],
-  "gerado_em": "2026-11-23T21:59:21Z"
+  "gerado_em": "2026-11-26T13:59:14Z"
 }
