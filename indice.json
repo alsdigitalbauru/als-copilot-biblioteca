@@ -126,6 +126,46 @@
       ]
     },
     {
+      "nome": "als-importacao-de-catalogo",
+      "versao": "1.0.1",
+      "titulo": "Importação de catálogo",
+      "o_que_faz": "Lê o arquivo de catálogo da empresa (XML ou JSON) e atualiza o Catálogo — preço, fotos, descrição e o que entrou ou saiu.",
+      "categoria": "Catálogo",
+      "quando": "No horário que você escolher, quantas vezes por dia quiser (começa todo dia às 03:00)",
+      "faz": [
+        "Você só coloca o link do arquivo do catálogo (XML ou JSON), de qualquer ramo",
+        "Entende sozinha quais campos são o nome, o preço, as fotos e a descrição, e guarda esse mapa para as próximas vezes",
+        "Atualiza o que mudou e inclui o que é novo; remove o que saiu do arquivo (se tiver mais de uma fonte, escolha Incluir)"
+      ],
+      "custo": "A IA entra na primeira leitura de uma fonte nova e quando o arquivo muda de formato, para refazer o mapa dos campos. Fora isso não usa IA e não tem custo.",
+      "pede": [
+        {
+          "rotulo": "Endereço do catálogo",
+          "tipo": "url",
+          "obrigatorio": true
+        },
+        {
+          "rotulo": "O que fazer com o que já está no catálogo",
+          "tipo": "escolha",
+          "obrigatorio": false,
+          "padrao": "reescrever"
+        },
+        {
+          "rotulo": "Orientações sobre os itens desta fonte",
+          "tipo": "texto",
+          "obrigatorio": false
+        }
+      ],
+      "versao_minima": "1.9.5",
+      "horario": "0 3 * * *",
+      "arquivo": "pacotes/als-importacao-de-catalogo-1.0.1.zip",
+      "sha256": "46aed89c17319e02cd94ef3dd0fc9fbd774d205d6750a773993f272528e15f55",
+      "assinatura": "R8i8MdM5+Z+qc6MRHaxtzYBFq6AlttAMl7+Cms0rD4BmaIxwyi6g9YI++8QNbHZxW/uzGgWjBfmRyL0LRVPBCA==",
+      "versoes": [
+        "1.0.1"
+      ]
+    },
+    {
       "nome": "importacao-de-catalogo",
       "versao": "1.0.1",
       "titulo": "Importação de catálogo",
@@ -166,5 +206,5 @@
       ]
     }
   ],
-  "gerado_em": "2026-11-26T13:59:14Z"
+  "gerado_em": "2026-11-26T13:59:18Z"
 }
