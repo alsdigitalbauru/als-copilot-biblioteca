@@ -166,6 +166,36 @@
       ]
     },
     {
+      "nome": "als-postar-nas-redes",
+      "versao": "1.2.0",
+      "titulo": "Postar nas redes",
+      "o_que_faz": "Posta um item do catálogo no Instagram e no Facebook — até 5 fotos reais no feed (as que o item tem; 1 foto é post de imagem única) e as mesmas nos stories — com a arte do modelo da empresa e a legenda montada da descrição.",
+      "categoria": "Redes sociais",
+      "quando": "Quando você pede ao agente",
+      "faz": [
+        "Posta um item do catálogo no Instagram e no Facebook, no feed e nos stories, com até 5 fotos",
+        "Monta a arte pelo modelo da empresa e a legenda pela descrição do item",
+        "Mostra a prévia e só posta depois do seu «sim»"
+      ],
+      "custo": "Sem IA, sem custo.",
+      "pede": [
+        {
+          "rotulo": "Modelo da legenda",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "padrao": "{item.nome}[ | {ficha.cidade}]\n\n[{item.descricao}\n\n][💰 {item.valor|moeda_inteira}\n][🔎 Cód. {item.referencia}]"
+        }
+      ],
+      "versao_minima": "1.6.9",
+      "horario": null,
+      "arquivo": "pacotes/als-postar-nas-redes-1.2.0.zip",
+      "sha256": "b00c1c94642c88e1d9414ceb3c14f0073bf9d4cc3a86c2f64e3671bf2893d554",
+      "assinatura": "/B00G9JfaVStQS7Bs3P+DJec2lVgFCLeh1Njkz9QT0IMagmQvYUFthRLjFfyK5sZxLlPZ7BQkdV4FjDKxtjtCQ==",
+      "versoes": [
+        "1.2.0"
+      ]
+    },
+    {
       "nome": "importacao-de-catalogo",
       "versao": "1.0.1",
       "titulo": "Importação de catálogo",
@@ -206,5 +236,5 @@
       ]
     }
   ],
-  "gerado_em": "2026-11-26T13:59:18Z"
+  "gerado_em": "2026-11-26T13:59:22Z"
 }
