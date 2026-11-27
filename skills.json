@@ -1,0 +1,16 @@
+{
+  "formato": 1,
+  "skills": [
+    {
+      "nome": "als-gestor-google-ads",
+      "versao": "1.0.0",
+      "arquivo": "skills/als-gestor-google-ads-1.0.0.zip",
+      "sha256": "9a5449076ef86734c8f2368f53d0688ff058467353f2344bd4b72fc4b6e43337",
+      "assinatura": "bQJuLrCbrOe8JKf+2kUn1XiHqK/Nmj/5MqVMT2EtEkg+sl2uNIm+1NF+76d8SA+mamGbPDCXmtuh+QdCn/L0AQ==",
+      "versoes": [
+        "1.0.0"
+      ]
+    }
+  ],
+  "gerado_em": "2026-11-27T11:39:55Z"
+}
