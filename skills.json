@@ -10,7 +10,17 @@
       "versoes": [
         "1.0.0"
       ]
+    },
+    {
+      "nome": "als-incluir-publicacao-no-conjunto",
+      "versao": "1.0.0",
+      "arquivo": "skills/als-incluir-publicacao-no-conjunto-1.0.0.zip",
+      "sha256": "641b2f501541d536ef5331036f9cb86f8efbbc3b32ff2354d8d5072b6ccc2e75",
+      "assinatura": "iHeMYADkKwyryLTTm4BYlUFU+LBQA9XB19bYkw34obxbgY0Bv2eTrpnCgujWfgEZ86uuztqVggjrTGeNKGIvAg==",
+      "versoes": [
+        "1.0.0"
+      ]
     }
   ],
-  "gerado_em": "2026-11-27T11:39:55Z"
+  "gerado_em": "2026-12-11T18:24:25Z"
 }
