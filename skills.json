@@ -13,14 +13,15 @@
     },
     {
       "nome": "als-incluir-publicacao-no-conjunto",
-      "versao": "1.0.0",
-      "arquivo": "skills/als-incluir-publicacao-no-conjunto-1.0.0.zip",
-      "sha256": "641b2f501541d536ef5331036f9cb86f8efbbc3b32ff2354d8d5072b6ccc2e75",
-      "assinatura": "iHeMYADkKwyryLTTm4BYlUFU+LBQA9XB19bYkw34obxbgY0Bv2eTrpnCgujWfgEZ86uuztqVggjrTGeNKGIvAg==",
+      "versao": "1.0.1",
+      "arquivo": "skills/als-incluir-publicacao-no-conjunto-1.0.1.zip",
+      "sha256": "b2f1ac672cff59c0296af408b50042cf342fb1f46388ec46d26490d694acba13",
+      "assinatura": "55125L3/sCYw5/YH2d7J9CVRS4hP2COVl+WnsS7J3EvvDJsGf7ubh3I3DXRd/QDSw35kCbMI+MEX2Wk6WcwjDg==",
       "versoes": [
-        "1.0.0"
+        "1.0.0",
+        "1.0.1"
       ]
     }
   ],
-  "gerado_em": "2026-12-11T18:24:25Z"
+  "gerado_em": "2026-12-11T18:31:38Z"
 }
